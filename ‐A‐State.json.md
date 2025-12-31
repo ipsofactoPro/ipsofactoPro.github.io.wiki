@@ -6,6 +6,8 @@ For this I use URL from
 https://github.com/ipsofactoPro/ipsofactoPro.github.io  --> private repo will give error
 https://github.com/lucianoCircelli/lucianocircelli.github.io --> public repo
 
+https://lucianocircelli.github.io
+
 Docker builds with 
 From repo root:
 dotnet restore
