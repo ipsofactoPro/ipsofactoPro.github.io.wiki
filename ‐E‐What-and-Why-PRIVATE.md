@@ -1,3 +1,5 @@
+My personal reasoning on the motive for uncompromising research: completed in June 2026
+
 ⭐ Simplified English Version
 Creating a private space on the internet protects you from speculative or hostile actors.
 In the past, trade was based on trust between people.
