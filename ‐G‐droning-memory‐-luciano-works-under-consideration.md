@@ -5,6 +5,6 @@ Initial Backbone as NVlink is being built with LASSO method and Turing test.
 Memory Container Private Account in a C Library GCC  
 The C++ library is compiled, archived and linked with libtool.
 
-Porting to New Hardware or Operating Systems
+Porting to New Hardware or Operating Systems --> Android phone + Windows 11 computers + Tahoe computers
 
 https://gcc.gnu.org/onlinedocs/gcc-16.1.0/libstdc++/manual/manual/internals.html
