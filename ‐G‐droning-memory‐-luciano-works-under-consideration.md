@@ -8,3 +8,8 @@ The C++ library is compiled, archived and linked with libtool.
 Porting to New Hardware or Operating Systems --> Android phone + Windows 11 computers + Tahoe computers
 
 https://gcc.gnu.org/onlinedocs/gcc-16.1.0/libstdc++/manual/manual/internals.html
+
+
+Silicon Valley lab, imposes deontological constraints onto its Pi chatbot
+
+Consequentialist algorithms are also crucial in software for autonomous vehicles: if an accident is unavoidable, a decision must be made on the least tragic way to crash
