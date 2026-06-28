@@ -19,3 +19,5 @@ Yampolskiy, an AI theoretician at the University of Louisville, argues that mora
 The world is a dangerous place.
 
 The line between intelligence, surveillance, and reconnaissance (ISR) and command and control (C2) is becoming increasingly blurred. We are witnessing chaotic policymaking in the face of cosmopolitan populations, and there is also the issue of nationality or country of residence. 
+
+How is the world order shaped? 
