@@ -25,3 +25,8 @@ How is the world order shaped?
 A lack of concept of state or notion or notion of citizenship (tax)
 
 The stories of the Templars and the Freemasons are linked—in legend if not in fact. The Templars were established in 1119 to provide safe passage to Christian pilgrims travelling to the holy places in Palestine, and they were so named because the King of Jerusalem at that time gave them living quarters in his palace on Temple Mount, then known as the Temple of Solomon. As it happens, the Temple of Solomon figures prominently in the symbolism of the Freemasons.
+
+
+Thanks for the suggestion, https://fenzo.ai/ . Computer logic has many branches. The goal is to simplify the intrusion blocking process, but I'm having trouble achieving this. How can I simplify it? The key question is whether the internet can be considered a set of registers.  
+So, if you have the time… 
+Register customization
