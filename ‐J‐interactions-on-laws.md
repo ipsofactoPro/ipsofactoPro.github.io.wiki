@@ -1,5 +1,5 @@
 https://www.garfield.law/
 
-Roman Empire administration --> Dominium
-Dominium becomes Roman Church in Provinces
-Roman Church becomes Gothic Church in cities
+Roman Empire administration --> Dominium (Castra Praetoria)
+Dominium becomes Roman Churches in Provinces
+Roman Church becomes Gothic Churches in cities
