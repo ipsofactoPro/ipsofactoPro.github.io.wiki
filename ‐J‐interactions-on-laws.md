@@ -5,7 +5,7 @@ Roman Empire administration --> Dominium (Castra Praetoria)
 Dominium becomes Roman Churches in Provinces
 Roman Church becomes Gothic Churches in cities.
 
-The sovereign status is unclear; we are discovering a private entity through the public sector, therefore an administration.
+Sovereign status fades with the spread of name servers (propagations); we are discovering a private entity through the public sector, therefore an administration.
 
 In the Economist -Brazilian cities are building vast surveillance networks- Jul 8th 2026
 
