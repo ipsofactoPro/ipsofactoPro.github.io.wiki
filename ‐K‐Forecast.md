@@ -1,0 +1,3 @@
+26_07_16
+Same individual right to automatic update according to client system
+State system with selection of the best services
