@@ -8,3 +8,7 @@ The force is a resistance that is verifiable.
 26_07_19
 
 Human capital is embedded within a globalized capital structure, with independent services. Global artificial intelligence utilizes open-source technologies. Stock exchanges, online trading platforms, cryptocurrency exchange rates, and monetary policy are all interconnected. Inevitably, for price stability, finance will fragment into blocks with multiple local governance structures.
+
+26_07_20
+
+Sanctions cut off its access to key global payments infrastructure but account-to-account payments(Zelle, Alipay and WeChat Pay)
