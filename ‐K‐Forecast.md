@@ -12,3 +12,4 @@ Human capital is embedded within a globalized capital structure, with independen
 26_07_20
 
 Sanctions cut off its access to key global payments infrastructure but account-to-account payments(Zelle, Alipay and WeChat Pay)
+Word app anchored by incumbent XML
