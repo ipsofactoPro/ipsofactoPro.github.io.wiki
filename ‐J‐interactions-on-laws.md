@@ -22,6 +22,6 @@ A social divide between social classes persists.
 The reforms in Cuba; the Taliban’s takeover of Kabul; Windows server 2022, RAW format my computer tock place in 2021 (Restrictions imposed on the private sector).
 Maybe it is because, the opposition or essentialists do not redistribute their illicit gains. 
 
-AI is conversatioanal and garfiel.law
+AI is conversatioanal and garfield.law
 
 
