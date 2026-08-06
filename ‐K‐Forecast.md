@@ -19,7 +19,8 @@ Local Interpretable Nodes (LIN) used in model reasoning, chain‑of‑thought st
 
 26_08_06
 
-I guess : Monte Carlo simulation can inherit in managed cell as custom exchange crypto transaction.  
+I guess : Monte Carlo simulation can inherit in managed cell as custom exchange crypto transaction.
+  https://farcaster.com/
 
 Brand endorsement (Often through chat streaming, podcasts)
 
