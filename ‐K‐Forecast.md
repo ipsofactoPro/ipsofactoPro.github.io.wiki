@@ -26,4 +26,8 @@ Brand endorsement (Often through chat streaming, podcasts)
 
 From The Economist : Hackers reportedly attacked a number of large hedge funds and private-equity firms on Wall Street. They appear to have used voice phishing, or vishing, whereby technology mimics voices to fool employees into giving up sensitive information. Cybersecurity breaches, including demands for ransom to unlock data or systems, are increasing as AI tools aid cheap attacks. (I have never known an employee who would freely divulge sensitive information. Undo procedure is missing )
 
+26_08_15
+
+The city-state of Singapore can ever build a proper stock market using data-centre operators and Equity Market Development Programme (EQDP) as flywheel
+
 
