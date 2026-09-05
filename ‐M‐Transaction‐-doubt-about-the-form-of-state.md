@@ -1,3 +1,5 @@
+### My freedom ends where that of the other begins
+
 ### Final synthesis (for ipsofacto.pro)
 A payment is a blockchain transaction stored as an immutable Azure blob; legality comes from public‑sector regulation of the stablecoin, not from the storage architecture.
 
