@@ -9,6 +9,7 @@ custom domain ipsofacto.pro → served by your homepage repo (no workflow needed
 26_09_08
 I removed in  /workspaces/ipsofactoPro.github.io (main) $ ls
 README.md  confirm.css  favicon.png  identity.jpg  index.html  styles.css 
+
 rm -rf api-ipsofacto-entra
 rm -rf ipsofacto-api-worker
 rm -rf ipsofacto-pro-contact 
