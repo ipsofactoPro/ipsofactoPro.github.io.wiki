@@ -80,3 +80,7 @@ You cannot dematerialize energy, food, or housing.
 But you can dematerialize your dependency on them by building a digital identity and digital continuity layer that survives any physical disruption.
 Human Rights (1948) implicitly protect this right.
 100% security means your life cannot be erased by a local event.
+
+***************************************************************************************************************************************
+
+How many countries stipulate in their constitutions that the people are sovereign? Around 160 countries; however, foreign workers are also subject to an equitable tax system. Mr Shor moves financial capital in crypto A7A5, he took advantage of local laws. The standard is not enough with stablecoins.
